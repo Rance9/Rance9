@@ -1131,6 +1131,12 @@ main:focus { outline: none; }
 }
 
 @media (min-width: 1024px) {
+  #projects .projects-grid .product-name.product-name--of {
+    align-self: start;
+  }
+}
+
+@media (min-width: 1024px) {
   #projects .projects-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
