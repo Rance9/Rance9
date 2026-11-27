@@ -1117,23 +1117,17 @@ main:focus { outline: none; }
   margin: 0;
 }
 
-/* NES Cart Concepts: the title wears its page's logo, lemon pixel letters
-   with coral and sky-blue layered shadows. */
-#projects .product-name--nc .product-name-top,
-#projects .product-name--nc .product-name-bottom {
-  color: #ccd278;
-  text-shadow: 2px 2px 0 #ec6a64, 4px 4px 0 #4c9aec;
-}
-#projects .product-name--nc .product-name-bottom {
-  letter-spacing: 0;
-  margin-right: 0;
+/* One Flame */
+#projects .product-name--of {
+  width: 100%;
+  max-width: 436px;
 }
 
-@media (max-width: 359px) {
-  #projects .product-name--nc .product-name-top,
-  #projects .product-name--nc .product-name-bottom {
-    text-shadow: 1px 1px 0 #ec6a64, 2px 2px 0 #4c9aec;
-  }
+#projects .product-name--of img {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
 }
 
 @media (min-width: 1024px) {
