@@ -1120,7 +1120,7 @@ main:focus { outline: none; }
 /* One Flame */
 #projects .product-name--of {
   width: 100%;
-  max-width: 436px;
+  max-width: 360px;
 }
 
 #projects .product-name--of img {
